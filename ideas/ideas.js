@@ -148,10 +148,13 @@ function renderGroups() {
   const liked = likedShots().length;
   lede.innerHTML = `Frames to shoot again on the X-S20. <a href="${siteUrl("ideas/park/?liked=1")}">Liked · ${liked}</a>`;
   main.innerHTML = `<div class="groups">${IDEAS.groups.map((group) => {
+    const mark = group.cover
+      ? `<img src="${esc(siteUrl(group.cover))}" alt="">`
+      : `<span class="group-mark">${esc(group.code || "")}</span>`;
     return `<a class="group" href="${esc(siteUrl(group.href))}">
-      <img src="${esc(siteUrl(group.cover))}" alt="">
+      ${mark}
       <div>
-        <p class="kicker">${ready} frames</p>
+        <p class="kicker">${esc(group.kicker || `${ready} frames`)}</p>
         <h2>${esc(group.title)}</h2>
         <p>${esc(group.blurb)}</p>
       </div>

@@ -20,6 +20,15 @@ const IDEAS = {
       "status": "ready",
       "blurb": "How to shoot each frame. 7 recipes cover all 79, most with one or two dials changed.",
       "cover": "public/ideas/park/c8cb66f7b4d713967ae3c5f67990e5a6_002_x1EB.jpg"
+    },
+    {
+      "id": "badminton",
+      "title": "Badminton",
+      "code": "CT",
+      "href": "ideas/badminton/",
+      "status": "ready",
+      "kicker": "Indoor court",
+      "blurb": "Two X-S20 cards for a gym. Clarity stays at 0 so the camera does not pause between frames."
     }
   ],
   "bases": [
